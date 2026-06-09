@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Espacial</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/navbar.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>MarsLink</h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="planetas.html">Planetas</a></li>
+                <li><a href="missoes.html">Missões</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="curiosidades.html">Curiosidades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="titulo-pagina">
+        <h1>Painel de Controle da Missão</h1>
+        <p id="relogio"></p>
+    </section>
+    
+    <section class="dashboard">
+
+        <div class="card">
+            <h2>Oxigênio</h2>
+            <span id="oxigenio">95%</span>
+            <progress id="oxigenioBar" value="95" max="100"></progress>
+        </div>
+
+        <div class="card">
+            <h2>Energia</h2>
+            <span id="energia">88%</span>
+            <progress id="energiaBar" value="88" max="100"></progress>
+        </div>
+
+        <div class="card">
+            <h2>Combustível</h2>
+            <span id="combustivel">72%</span>
+            <progress id="combustivelBar" value="72" max="100"></progress>
+        </div>
+
+        <div class="card">
+            <h2>Temperatura</h2>
+            <span id="temperatura">22°C</span>
+        </div>
+
+        <div class="card">
+            <h2>Radiação</h2>
+            <span id="radiacao">14%</span>
+            <progress id="radiacaoBar" value="14" max="100"></progress>
+        </div>
+
+        <div class="card">
+            <h2>Comunicação</h2>
+            <span id="comunicacao">Estável</span>
+        </div>
+
+        <div class="card">
+            <h2>Meteoros Detectados</h2>
+            <span id="meteoros">5</span>
+        </div>
+
+        <div class="card">
+            <h2>Status da Missão</h2>
+            <span>Operacional</span>
+        </div>
+
+    </section>
+
+</body>
+
+<script src="js/dashboard.js"></script>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planetas - MarsLink</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/planetas.css">
+    <link rel="stylesheet" href="css/navbar.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>MarsLink</h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="planetas.html">Planetas</a></li>
+                <li><a href="missoes.html">Missões</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="curiosidades.html">Curiosidades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="titulo-pagina">
+        <h1>Sistema Solar</h1>
+        <p>Clique em um planeta para visualizar informações.</p>
+    </section>
+
+    <section class="container">
+
+        <div class="card" onclick="abrirPlaneta('mercurio')">
+            <img src="imagens/mercurio.jpg" alt="Mercúrio">
+            <h3>Mercúrio</h3>
+        </div>
+
+        <div class="card" onclick="abrirPlaneta('venus')">
+            <img src="imagens/venus.jpg" alt="Vênus">
+            <h3>Vênus</h3>
+        </div>
+
+        <div class="card" onclick="abrirPlaneta('terra')">
+            <img src="imagens/terra.jpg" alt="Terra">
+            <h3>Terra</h3>
+        </div>
+
+        <div class="card" onclick="abrirPlaneta('marte')">
+            <img src="imagens/marte.jpg" alt="Marte">
+            <h3>Marte</h3>
+        </div>
+
+        <div class="card" onclick="abrirPlaneta('jupiter')">
+            <img src="imagens/jupiter.jpg" alt="Júpiter">
+            <h3>Júpiter</h3>
+        </div>
+
+        <div class="card" onclick="abrirPlaneta('saturno')">
+            <img src="imagens/saturno.jpg" alt="Saturno">
+            <h3>Saturno</h3>
+        </div>
+
+        <div class="card" onclick="abrirPlaneta('urano')">
+            <img src="imagens/urano.jpg" alt="Urano">
+            <h3>Urano</h3>
+        </div>
+
+        <div class="card" onclick="abrirPlaneta('netuno')">
+            <img src="imagens/netuno.jpg" alt="Netuno">
+            <h3>Netuno</h3>
+        </div>
+
+    </section>
+
+    <!-- Modal -->
+
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <span class="fechar" onclick="fecharModal()">&times;</span>
+
+            <h2 id="nome"></h2>
+
+            <img id="imagem" src="" alt="">
+
+            <p id="tipo"></p>
+            <p id="temperatura"></p>
+            <p id="distancia"></p>
+            <p id="diametro"></p>
+            <p id="luas"></p>
+            <p id="gravidade"></p>
+            <p id="ano"></p>
+            <p id="exploracao"></p>
+            <p id="curiosidade"></p>
+            <p id="peso"></p>
+
+            <button class="btn-voltar" onclick="fecharModal()">
+                ← Voltar aos Planetas
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="js/planetas.js"></script>
+
+</body>
+</html>

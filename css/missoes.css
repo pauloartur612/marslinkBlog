@@ -1,0 +1,109 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+body{
+    background:#050816;
+    color:white;
+    font-family:'Poppins',sans-serif;
+}
+
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(10px);
+}
+
+header h1{
+    color:#00bfff;
+    font-family:'Orbitron',sans-serif;
+    margin-bottom:10px;
+}
+
+.titulo-pagina{
+    padding-top:120px;
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.titulo-pagina h1{
+    font-family:'Orbitron',sans-serif;
+    color:#00bfff;
+    margin-bottom:10px;
+}
+
+.timeline{
+    width:80%;
+    margin:0 auto;
+    padding-bottom:50px;
+
+    position:relative;
+}
+
+.timeline::before{
+    content:'';
+    position:absolute;
+
+    left:50%;
+    transform:translateX(-50%);
+
+    width:4px;
+    height:100%;
+
+    background:#00bfff;
+}
+
+.missao{
+    width:50%;
+    padding:20px;
+    position:relative;
+}
+
+.missao:nth-child(odd){
+    left:0;
+    text-align:right;
+}
+
+.missao:nth-child(even){
+    left:50%;
+}
+
+.ano{
+    font-size:1.5rem;
+    font-weight:bold;
+    color:#00bfff;
+    margin-bottom:10px;
+}
+
+.conteudo{
+    background:#0c1024;
+    padding:20px;
+    border-radius:15px;
+    border:1px solid #1f2a4d;
+}
+
+.conteudo h2{
+    margin-bottom:10px;
+}
+
+@media(max-width:768px){
+
+    .timeline::before{
+        left:20px;
+    }
+
+    .missao{
+        width:100%;
+        left:0 !important;
+        padding-left:50px;
+        text-align:left !important;
+    }
+}

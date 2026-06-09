@@ -1,0 +1,161 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    background:#050816;
+    color:white;
+    font-family:'Poppins',sans-serif;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(10px);
+}
+
+header h1{
+    color:#00bfff;
+    font-family:'Orbitron',sans-serif;
+    margin-bottom:10px;
+}
+
+@media (max-width: 768px){
+
+    .container{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 480px){
+
+    .container{
+        grid-template-columns:1fr;
+    }
+
+}
+
+
+
+
+.titulo-pagina{
+    padding-top:120px;
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.titulo-pagina h1{
+    font-family:'Orbitron',sans-serif;
+    color:#00bfff;
+    margin-bottom:10px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+
+    gap:25px;
+    padding-bottom:50px;
+}
+
+.card{
+    background:#0c1024;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border:1px solid #00bfff;
+}
+
+.card img{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+.card h3{
+    margin-top:15px;
+}
+
+/* MODAL */
+
+
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.8);
+}
+
+.modal-content{
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.modal-content p{
+    text-align:left;
+    margin:10px 0;
+    line-height:1.6;
+    border-bottom:1px solid #1f2a4d;
+    padding-bottom:8px;
+}
+
+.modal-content h2{
+    color:#00bfff;
+    margin-bottom:20px;
+}
+
+.modal-content img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    margin-bottom:20px;
+}
+
+.fechar{
+    position:absolute;
+    right:20px;
+    top:15px;
+
+    font-size:30px;
+    cursor:pointer;
+}
+
+.btn-voltar{
+    margin-top:20px;
+    padding:12px 25px;
+
+    background:#00bfff;
+    color:white;
+
+    border:none;
+    border-radius:8px;
+
+    cursor:pointer;
+    font-size:16px;
+
+    transition:0.3s;
+}
+
+.btn-voltar:hover{
+    background:#0099cc;
+    transform:translateY(-2px);
+}
